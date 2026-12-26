@@ -1,0 +1,5 @@
+# Whitelist: ignore everything, then allow only what the backend build needs
+*
+!pom.xml
+!src
+src/main/resources/static
